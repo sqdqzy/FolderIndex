@@ -1,0 +1,16 @@
+folder=C:\Windows\System32
+mode=capped
+threshold=10
+showFirst=5
+depth=1
+dirs_loaded=198
+nodes=12945
+rows=28
+window=1680x1080
+root_scan_ms=29.839
+expand_ms=285.288
+rebuild_rows_ms=0.083
+render_ms=10.229
+scroll_avg_ms=9.355
+scroll_max_ms=13.586
+frames=80

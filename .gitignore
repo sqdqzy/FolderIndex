@@ -1,0 +1,12 @@
+# 构建中间产物（app.res 由 build.sh / build.bat 重新生成）
+build/
+
+# 本地生成的测试夹具与压力目录（用 tests/make_fixture.py 重新生成，体积很大）
+tests/fixture/
+tests/big/
+
+# UI 测试运行产物（截图 BMP 约 7 MB 一张；日志 tests/uitest.log 保留入库）
+tests/uitest_*.bmp
+tests/uitest_work/
+tests/utwork_*/
+tests/rmprobe_out.txt

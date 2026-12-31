@@ -1,0 +1,16 @@
+folder=C:\Users\zyh13\Desktop\桌面上的文件夹\编程\2026-12-31-19-10-38\FolderIndex\tests\big
+mode=capped
+threshold=10
+showFirst=5
+depth=0
+dirs_loaded=1
+nodes=20001
+rows=7
+window=1680x1080
+root_scan_ms=149.145
+expand_ms=149.425
+rebuild_rows_ms=0.110
+render_ms=6.203
+scroll_avg_ms=6.428
+scroll_max_ms=8.504
+frames=80

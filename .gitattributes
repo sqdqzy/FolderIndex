@@ -1,0 +1,19 @@
+# 二进制文件不做行尾转换与文本 diff
+*.exe binary
+*.ico binary
+*.png binary
+*.bmp binary
+*.jpg binary
+
+# 源码与脚本固定行尾，避免 autocrlf 检出成 CRLF 后 bash 脚本无法执行
+*.c text eol=lf
+*.h text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.rc text eol=lf
+*.manifest text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.bat text eol=crlf
+.gitignore text eol=lf
+.gitattributes text eol=lf

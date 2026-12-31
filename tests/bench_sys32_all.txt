@@ -1,0 +1,16 @@
+folder=C:\Windows\System32
+mode=all
+threshold=10
+showFirst=5
+depth=1
+dirs_loaded=198
+nodes=12945
+rows=12911
+window=1680x1080
+root_scan_ms=30.387
+expand_ms=219.742
+rebuild_rows_ms=0.157
+render_ms=10.261
+scroll_avg_ms=11.769
+scroll_max_ms=19.333
+frames=80
