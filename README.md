@@ -5,6 +5,8 @@
 - 可执行文件：`FolderIndex.exe`（**64 位 PE32+ / x86-64**，静态链接，仅依赖系统自带 DLL，单文件约 0.7 MB）
 - 64 位工具链：`D:\DevTools\w64devkit`（GCC 16.2.0，`x86_64-w64-mingw32`，含 gcc / windres / gdb / make，绿色解压、未改系统 PATH）
 - 原先的 32 位 `D:\DevTools\mingw32` 原样保留，未做改动
+- 许可证：**MIT**（完全开放：可自由使用、修改、分发、商用，只需保留版权与许可声明），见 [LICENSE](LICENSE)
+- 仓库：GitHub <https://github.com/sqdqzy/FolderIndex> · Gitee <https://gitee.com/sqdqzy/FolderIndex>
 
 ## 界面
 
@@ -189,6 +191,7 @@ bash tests/run_uitest.sh                # 运行 62 项 UI 自动化测试（等
 ```
 FolderIndex/
 ├─ FolderIndex.exe        构建产物（64 位）
+├─ LICENSE                MIT 许可证
 ├─ build.bat / build.sh   构建脚本（w64devkit）
 ├─ src/
 │  ├─ app.h               公共类型、常量、模块接口
@@ -221,3 +224,13 @@ FolderIndex/
 - **未实现**：拖拽移动文件、多选批量操作、永久删除、撤销栈、搜索历史、按内容搜索、文件图标（当前是按扩展名着色的自绘图标）。
 - 界面按系统 DPI 缩放（本机 150% 下所有尺寸/字体按比例放大）；未做 Per-Monitor 动态切换（清单里声明的是 system aware）。
 - **运行位置提示**：部分机器的安全软件会限制「位于桌面工作区内的 exe」创建/删除目录。这不影响浏览、搜索、打开、重命名（同一目录内）等大多数功能；若发现新建/粘贴/删除文件夹被拒绝（状态栏报 `拒绝访问`），把 `FolderIndex.exe` 复制到 `%LOCALAPPDATA%` 或 `D:\Tools` 一类目录运行即可。
+
+## 许可证
+
+本项目以 **MIT License** 完全开放发布：你可以自由使用、复制、修改、合并、发布、分发、再许可和/或销售本软件的副本，也可以商用、闭源集成，唯一要求是保留版权声明与许可声明（详见 [LICENSE](LICENSE)）。
+
+```
+MIT License
+
+Copyright (c) 2026 sqdqzy
+```
